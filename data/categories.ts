@@ -37,7 +37,7 @@ export const CATEGORIES: Record<CategoryId, Category> = {
     icon: 'infinite',
     gradient: Colors.gradients.philosophy,
     accent: Colors.accents.philosophy,
-    description: 'Timeless wisdom and deep reflection',
+    description: 'Big questions with no easy answers',
   },
   finance: {
     id: 'finance',
@@ -45,7 +45,7 @@ export const CATEGORIES: Record<CategoryId, Category> = {
     icon: 'trending-up',
     gradient: Colors.gradients.finance,
     accent: Colors.accents.finance,
-    description: 'Build wealth, understand money',
+    description: 'How money actually works',
   },
   poetry: {
     id: 'poetry',
@@ -53,7 +53,7 @@ export const CATEGORIES: Record<CategoryId, Category> = {
     icon: 'book',
     gradient: Colors.gradients.poetry,
     accent: Colors.accents.poetry,
-    description: 'Words that move the soul',
+    description: 'Language pushed to its limit',
   },
   technology: {
     id: 'technology',
@@ -61,7 +61,7 @@ export const CATEGORIES: Record<CategoryId, Category> = {
     icon: 'hardware-chip',
     gradient: Colors.gradients.technology,
     accent: Colors.accents.technology,
-    description: 'How our world is built',
+    description: 'The systems shaping everyday life',
   },
   motivation: {
     id: 'motivation',
@@ -69,7 +69,7 @@ export const CATEGORIES: Record<CategoryId, Category> = {
     icon: 'flash',
     gradient: Colors.gradients.motivation,
     accent: Colors.accents.motivation,
-    description: 'Fuel for your ambitions',
+    description: 'Ideas that actually push you forward',
   },
   lesson: {
     id: 'lesson',
@@ -77,7 +77,7 @@ export const CATEGORIES: Record<CategoryId, Category> = {
     icon: 'compass',
     gradient: Colors.gradients.lesson,
     accent: Colors.accents.lesson,
-    description: 'Earned wisdom from lived experience',
+    description: 'Hard-won lessons from real experience',
   },
   quote: {
     id: 'quote',
@@ -85,7 +85,7 @@ export const CATEGORIES: Record<CategoryId, Category> = {
     icon: 'chatbubble-ellipses',
     gradient: Colors.gradients.quote,
     accent: Colors.accents.quote,
-    description: 'Words worth remembering',
+    description: 'Lines that stay with you',
   },
   science: {
     id: 'science',
@@ -93,7 +93,7 @@ export const CATEGORIES: Record<CategoryId, Category> = {
     icon: 'flask',
     gradient: Colors.gradients.science,
     accent: Colors.accents.science,
-    description: 'Curiosity meets discovery',
+    description: 'How the world works under the surface',
   },
   history: {
     id: 'history',
@@ -101,7 +101,7 @@ export const CATEGORIES: Record<CategoryId, Category> = {
     icon: 'time',
     gradient: Colors.gradients.history,
     accent: Colors.accents.history,
-    description: 'Lessons from those who came before',
+    description: 'What happened, and why it still matters',
   },
   psychology: {
     id: 'psychology',
@@ -109,7 +109,7 @@ export const CATEGORIES: Record<CategoryId, Category> = {
     icon: 'brain',
     gradient: Colors.gradients.psychology,
     accent: Colors.accents.psychology,
-    description: 'Understanding the human mind',
+    description: 'Why people do what they do',
   },
   leadership: {
     id: 'leadership',
@@ -117,7 +117,7 @@ export const CATEGORIES: Record<CategoryId, Category> = {
     icon: 'people',
     gradient: Colors.gradients.leadership,
     accent: Colors.accents.leadership,
-    description: 'Leading with purpose and clarity',
+    description: 'What it takes to guide others well',
   },
 };
 
